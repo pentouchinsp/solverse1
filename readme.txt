@@ -1,0 +1,1 @@
+Replace assets/logo.png with your final mark if needed.
